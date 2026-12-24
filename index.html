@@ -757,6 +757,14 @@ header h1{white-space:nowrap;font-size:19px!important}.brand{min-width:0;gap:8px
 .cx-ed{margin-top:10px}.cx-ed .grid2{display:grid;grid-template-columns:1.6fr 1fr;gap:8px}.cx-edb{display:flex;gap:8px;margin-top:8px}.cx-edb>*{flex:1;height:42px}
 .cx-na{display:block;width:100%;margin-top:10px;height:42px;border-radius:12px;border:1.5px dashed #C2410C;background:transparent;color:#F59E0B;font-weight:700;font-size:13.5px;cursor:pointer}.cx-na:disabled{opacity:.6}
 .cx-ft{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.cx-sum{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;padding:0;color:inherit;text-align:start;cursor:pointer;font:inherit}
+.cx-sum .cc-av{flex:none;width:34px;height:34px}.cx-sn{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.cx-sn b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cx-sn small{color:var(--mute);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cx-pl{flex:none;display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:150px;gap:4px}.cx-pl span{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px}
+.cx-chev{flex:none;width:22px;height:22px;color:var(--mute);transition:transform .2s}.cx-chev svg{width:22px;height:22px}.cx.open .cx-chev{transform:rotate(180deg)}
+#clist .cx{padding:10px 12px;margin-bottom:8px}#clist .cx:not(.open){border-radius:999px}#clist .cx.open{border-radius:14px}.cx-body{display:none;margin-top:12px;border-top:1px solid var(--line);padding-top:12px}.cx.open .cx-body{display:block}
+.cx-info{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-bottom:10px}.cx-info div{min-width:0}.cx-info small{display:block;color:var(--mute);font-size:11.5px}.cx-info b{display:block;font-size:14.5px;overflow-wrap:anywhere}
+.cx-body .cx-ac{margin-top:10px}.cx-delb{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:10px;height:40px;border-radius:12px;border:1px dashed var(--line);background:none;color:var(--mute);font-size:13px;font-weight:700;cursor:pointer}.cx-delb svg{width:16px;height:16px}
+.cx-tr{margin:8px 0 0;padding:8px 12px;border-radius:10px;background:rgba(245,158,11,.12);color:#F59E0B;font-size:13px;font-weight:700}
 .cx-ft button{height:46px;border-radius:12px;font-weight:800;font-size:14px;cursor:pointer;border:1.5px solid}
 .cx-ok{background:transparent;border-color:var(--sage)!important;color:var(--sage)}.cx-ok.on{background:var(--sage);color:#0B0B0C}
 .cx-no{background:transparent;border-color:var(--line)!important;color:var(--mute)}.cx-no.on{background:var(--redbg);border-color:var(--red)!important;color:var(--red)}
@@ -863,10 +871,16 @@ document.addEventListener('change',function(ev){var t=ev.target;if(!t.dataset||t
 var rd=new FileReader();rd.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,1100/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
 var old=q.windows[i].pph[k];q.windows[i].pph[k]=c.toDataURL('image/jpeg',.75);try{save()}catch(e){q.windows[i].pph[k]=old;toast('الذاكرة عامرة: الصورة ما تسجلاتش')}wsWins()};im.src=rd.result};rd.readAsDataURL(f)});
 </script>
+<style>/* الهيدر : كل حاجة ف بلاصتها، بلا ما يتلاقاو */
+header{gap:10px}header .brand{flex:1 1 auto;min-width:0;overflow:hidden}header .brand>div{min-width:0;overflow:hidden}
+header h1,header small{overflow:hidden;text-overflow:ellipsis}.hbtn{flex:none}
+@media (max-width:400px){header{padding-left:12px;padding-right:12px}.hbtn{gap:5px!important}.hbtn .icon-btn{width:36px!important;height:36px!important}.hbtn .icon-btn svg{width:19px;height:19px}header h1{font-size:17px!important}header small{font-size:11.5px!important}.brand .logo{width:34px!important;height:34px!important}}
+@media (max-width:350px){header small{display:none}header h1{font-size:15px!important}.hbtn .icon-btn{width:34px!important;height:34px!important}}
+</style>
 </head>
 <body>
 <header>
-  <div class="brand"><svg class="logo" viewBox="0 0 48 48" width="42" height="42" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#000000" stroke="#C1F11D" stroke-width="2"/><path d="M11 13h26" stroke="#C1F11D" stroke-width="3" stroke-linecap="round"/><path d="M14 17c-3 6 3 8 0 14s3 8 0 11M24 17c-3 6 3 8 0 14s3 8 0 11M34 17c-3 6 3 8 0 14s3 8 0 11" fill="none" stroke="#C1F11D" stroke-width="2.6" stroke-linecap="round"/></svg><div><h1>GHAMIA &amp; CO</h1><small>ستائر حسب المقاس</small></div></div>
+  <div class="brand"><img class="logo" src="icon-192.png" width="42" height="42" alt="" style="border-radius:12px"><div><h1>GHAMIA &amp; CO</h1><small>ستائر حسب المقاس</small></div></div>
   <div class="hbtn"><button class="icon-btn" id="exb" aria-label="المصاريف">💸</button><button class="icon-btn" id="phb" aria-label="النمر ديال الحرايفية">📇</button><button class="icon-btn" id="trb" aria-label="الترجمة">🌐</button><button class="icon-btn" id="bell" aria-label="الإعدادات"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
 </header>
 
@@ -1000,27 +1014,36 @@ function importLeads(a){let n=0;(a||[]).forEach(l=>{const phone=String(l.phone||
   clients.unshift({id:Date.now()+n,name,phone,city:l.city||l.ville||'',addr:l.address||l.adresse||'',nbw:+(l.nbw||l.windows||l.fenetres)||ws.length||0,ws,measure:(ws.length||['oui','yes',true].includes(l.known))?'known':'unknown',details:l.notes||'',src:'meta',status:'pending',date:'',time:''});n++});
   save();render();return n}
 window.GHAMIA={importLeads,parseWs};
+const cVis=c=>true;   /* كل الزبناء كيبانو؛ « من الدرية » غير ملي تأكدو معاها */
+const cDr=c=>c.src==='jadwal'&&(c.jok||c.status==='confirmed'||!!c.date);
+const agoT=t=>{const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<1?'دابا':m<60?m+' د':m<1440?Math.round(m/60)+' س':Math.round(m/1440)+' يوم'};
 function renderClients(){
   const chips=[['confirmed','مؤكدة'],['pending','في الانتظار'],['all','الكل']];if(!chips.some(x=>x[0]===filter))filter='pending';
-  $('#chips').innerHTML=chips.map(([k,l])=>{const n=k==='all'?clients.length:clients.filter(c=>c.status===k).length;return `<button class="chip ${filter===k?'on':''}" data-f="${k}">${l} (${n})</button>`}).join('');
-  const list=clients.filter(c=>filter==='all'||c.status===filter).sort((a,b)=>(b.nw?1:0)-(a.nw?1:0));
+  $('#chips').innerHTML=chips.map(([k,l])=>{const V=clients.filter(cVis),n=k==='all'?V.length:V.filter(c=>c.status===k).length;return `<button class="chip ${filter===k?'on':''}" data-f="${k}">${l} (${n})</button>`}).join('');
+  const list=clients.filter(c=>cVis(c)&&(filter==='all'||c.status===filter)).sort((a,b)=>(b.nw?1:0)-(a.nw?1:0));
   const PEN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
     PIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
     BIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>',
+    CHEV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>',
     CAL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
     mapU=c=>/^https?:/i.test(c.loc)?esc(c.loc):'https://maps.google.com/?q='+encodeURIComponent(c.loc);
   $('#clist').innerHTML=list.length?list.map(c=>`
-  <article class="card cx cx-${c.status}${c.nw?' cx-new':''}" data-id="${c.id}">
-    <div class="cx-tags">${c.nw?'<span class="cx-nw">NEW</span>':''}${c.src==='jadwal'?'<span class="cx-src">الدرية</span>':''}<span class="cx-st cx-st-${c.status}">${c.status==='out'?'ملغية':ST[c.status]}</span><button type="button" class="cx-del" data-del="${c.id}" aria-label="حذف">${BIN}</button></div>
-    <div class="cx-h"><span class="cc-av pav">${avSVG(genOf(c))}</span><div class="cx-t"><h3><bdi>${esc(c.name)}</bdi></h3><div class="cx-city"><bdi>${esc(c.city||'—')}</bdi>${c.addr?' · <bdi>'+esc(c.addr)+'</bdi>':''}${+c.nbw?' · '+(+c.nbw)+' شراجم':''}</div></div></div>
-    <div class="cx-ac"><a class="cx-b cx-call" href="${tel(c.phone)}">${ic.phone}<span>اتصال</span></a><a class="cx-b cx-wa" href="${wa(c.phone)}${rdvMsg(c)}" target="_blank" rel="noopener">${ic.wa}<span>WhatsApp</span></a>${c.loc?`<a class="cx-b cx-map" href="${mapU(c)}" target="_blank" rel="noopener" aria-label="الموقع">${PIN}</a>`:''}</div>
+  <article class="card cx cx-${c.status}${c.nw?' cx-new':''}${CXO.has(String(c.id))?' open':''}" data-id="${c.id}">
+    <button type="button" class="cx-sum" data-cxo="${c.id}"><span class="cc-av pav">${avSVG(genOf(c))}</span><span class="cx-sn"><b><bdi>${esc(c.name)}</bdi></b><small>${c.date?'<bdi dir="ltr">'+c.date.split('-').reverse().slice(0,2).join('/')+' · '+esc(c.time||'')+'</bdi>':'بلا موعد'}${c.city?' · <bdi>'+esc(c.city)+'</bdi>':''}</small></span><span class="cx-pl">${c.nw?'<span class="cx-nw">NEW</span>':''}${cDr(c)?'<span class="cx-src">من الدرية'+(c.jat?' · قبل '+agoT(c.jat):'')+'</span>':''}<span class="cx-st cx-st-${c.status}">${c.status==='out'?'ملغية':ST[c.status]}</span></span><span class="cx-chev">${CHEV}</span></button>
+    <div class="cx-body">
+    <div class="cx-info"><div><small>الاسم</small><b><bdi>${esc(c.name)}</bdi></b></div><div><small>التيليفون</small><b><bdi dir="ltr">${esc(c.phone||'—')}</bdi></b></div><div><small>المدينة</small><b><bdi>${esc(c.city||'—')}</bdi>${c.addr?' · <bdi>'+esc(c.addr)+'</bdi>':''}</b></div>${+c.nbw?'<div><small>الشراجم</small><b>'+(+c.nbw)+'</b></div>':''}</div>
+    ${c.src==='jadwal'&&+c.tries&&!c.date?`<div class="cx-tr">الدرية عيطات ليه ${+c.tries} ${+c.tries>1?'مرات':'مرة'} و ما جاوبش${+c.tries>=4?' · تلغى':''}</div>`:''}
     ${String(c.details||'').trim()?`<div class="cx-note"><b>${c.src==='jadwal'?'ملاحظة الدرية':'ملاحظة'}</b><p>${esc(String(c.details).trim())}</p></div>`:''}
     <div class="cx-rdv"><span class="cx-ri">${CAL}</span><div class="cx-rt"><small>موعد القياس</small><b>${c.date?longDate(c.date)+' · <bdi dir="ltr">'+esc(c.time||'')+'</bdi>':'ما محددش'}</b></div><button type="button" class="cx-pen" data-cxe="${c.id}" aria-label="بدل الموعد">${PEN}</button></div>
-    ${c.src==='jadwal'?`<button type="button" class="cx-na" data-noans="${c.id}">ما جاوبنيش · قول للدرية تعاود تعيط ليه</button>`:''}
     <div class="cx-ed" hidden><div class="grid2">${dmHTML('class="i-date"',c.date||'')}<input type="time" class="i-time" value="${c.time||'16:00'}" min="10:00" max="22:00" aria-label="الساعة"></div><div class="cx-edb"><button class="gold" data-act="rdv">حفظ الموعد</button>${c.date?'<button class="ghost" data-act="clear">حيد الموعد</button>':''}</div></div>
+    ${c.src==='jadwal'?`<button type="button" class="cx-na" data-noans="${c.id}">ما جاوبنيش · قول للدرية تعاود تعيط ليه</button>`:''}
+    <div class="cx-ac"><a class="cx-b cx-call" href="${tel(c.phone)}">${ic.phone}<span>اتصال</span></a><a class="cx-b cx-wa" href="${wa(c.phone)}${rdvMsg(c)}" target="_blank" rel="noopener">${ic.wa}<span>WhatsApp</span></a>${c.loc?`<a class="cx-b cx-map" href="${mapU(c)}" target="_blank" rel="noopener" aria-label="الموقع">${PIN}</a>`:''}</div>
     <div class="cx-ft"><button class="cx-ok ${c.status==='confirmed'?'on':''}" data-act="status" data-s="confirmed">تأكيد الطلبية</button><button class="cx-no ${c.status==='out'?'on':''}" data-act="status" data-s="out">إلغاء الطلبية</button></div>
+    <button type="button" class="cx-del cx-delb" data-del="${c.id}" aria-label="حذف">${BIN}<span>حذف الزبون</span></button>
+    </div>
   </article>`).join(''):`<div class="empty">ما كاين حتى زبون هنا.</div>`;
 }
+const CXO=new Set();document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-cxo]');if(!b)return;const a=b.closest('.cx'),id=b.dataset.cxo;if(!a)return;const o=a.classList.toggle('open');o?CXO.add(id):CXO.delete(id)});
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('[data-noans]');if(!b)return;e.stopPropagation();const c=clients.find(x=>String(x.id)===b.dataset.noans);if(!c||!window.jNoAns)return;
   b.disabled=true;b.textContent='كنصيفط للدرية…';try{const j=await window.jNoAns(c.phone);if(j&&j.ok){b.textContent='تصيفطات للدرية';toast('الدرية غادي تعاود تعيط ل '+c.name)}else{b.disabled=false;b.textContent='ما جاوبنيش · قول للدرية تعاود تعيط ليه';toast(j&&j.error==='notfound'?'ما لقيتش الزبون ف الجدول':'ما تصيفطاتش، عاود')}}catch(x){b.disabled=false;b.textContent='ما جاوبنيش · قول للدرية تعاود تعيط ليه';toast('ما كاينش الأنترنيت، عاود')}},true);
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('#clist .cx');if(!a)return;const c=clients.find(x=>String(x.id)===a.dataset.id);
@@ -1051,7 +1074,7 @@ function renderPlanner(){
 }
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-talk]');if(!b)return;e.stopPropagation();const c=clients.find(x=>String(x.id)===b.dataset.talk);if(c){c.talk=1;save();render();toast('✓ مزيان')}},true);
 function badges(){
-  const n=clients.filter(c=>c.status==='pending').length,p=planned().length;
+  const n=clients.filter(c=>cVis(c)&&c.status==='pending').length,p=planned().length;
   $('#cnt-c').textContent=n;$('#cnt-c').style.display=n?'grid':'none';
   $('#cnt-p').textContent=p;$('#cnt-p').style.display=p?'grid':'none';
 }
@@ -2115,6 +2138,8 @@ const HALF={am:{l:'الصباح',i:'☀️',t:'10:00',r:'10:00 - 16:00'},pm:{l:'
 const SLK={work:{l:'التركيب والتبضع',s:'',f:'10:00',t:'16:00',c:'#FF4D4F',i:'🔧'},shop:{l:'التبضع',s:'الثوب واللوازم',f:'10:00',t:'22:00',c:'#3B82F6',i:'🛒'},inst:{l:'التركيب',s:'زبون واحد',f:'10:00',t:'22:00',d:'11:00',c:'#FF4D4F',i:'🔧'},
   meas:{l:'القياسات',s:'2 زبناء ف كل نص نهار',f:'10:00',t:'22:00',d:'16:00',c:'#22C55E',i:'📏'},jem:{l:'الجمعة',s:'الجامع',f:'—',t:'—',c:'#6B7280',i:'🕌'},closed:{l:'المحلات مسدودين',s:'غير القياسات',f:'—',t:'—',c:'#6B7280',i:'🚫'}};
 function dayK(d){const w=(typeof d==='string'?parse(d):d).getDay();return{am:w===5?'jem':w===0?'closed':'work',pm:'meas'}}
+const INST_H=6;   /* التركيب كياخد 6 سوايع، من بعدها عاد القياس */
+const plusH=(t,n)=>{const m=String(t||'').match(/^(\d{1,2}):(\d{2})/);if(!m)return'';const x=Math.min(23*60+59,(+m[1]+n)*60+ +m[2]);return String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
 function halfOf(h){return String(h||'')<'16:00'?'am':'pm'}
 function slotEv(d,excl){const r={rv:[],tk:[],dl:[]};
   clients.forEach(c=>{if(c.date===d&&c.time&&c.status!=='out'&&('c'+c.id)!==excl)r.rv.push({t:c.time,l:'موعد القياس : '+c.name})});
@@ -2124,19 +2149,20 @@ function slotBusy(d,hf,excl){const e=slotEv(d,excl);const L=hf==='am'?e.dl.conca
 function nextSlot(kind,from,excl){const td=iso(new Date());let st=from<td?td:from;for(let n=0;n<120;n++){const dd=addDays(parse(st),n),d=iso(dd),k=dayK(dd),e=slotEv(d,excl),nt=nTask(e);
     if(kind==='shop'&&k.am==='work'&&(e.tk.length||nt<2))return{d,hf:'am',t:SLK.shop.f};
     if(kind==='inst'&&k.am==='work'&&!e.dl.length&&!e.rv.length&&nt<2)return{d,hf:'am',t:SLK.inst.d};
-    if(kind==='meas'){const ra=e.rv.filter(x=>halfOf(x.t)==='am').length,rp=e.rv.length-ra;if(k.am!=='jem'&&!e.dl.length&&!e.tk.length&&ra<2&&d>td)return{d,hf:'am',t:'10:00'};if(rp<2)return{d,hf:'pm',t:SLK.meas.d}}}return null}
+    if((kind==='shop'||kind==='inst')&&k.am==='jem'&&!e.dl.length&&!e.rv.some(x=>halfOf(x.t)==='pm')&&nt<2&&(kind==='shop'||!e.tk.length))return{d,hf:'pm',t:'16:00'};   /* الجمعة : من 16:00 */
+    if(kind==='meas'){const ra=e.rv.filter(x=>halfOf(x.t)==='am').length,rp=e.rv.length-ra;if(k.am!=='jem'&&!e.dl.length&&!e.tk.length&&ra<2&&d>td)return{d,hf:'am',t:'10:00'};const ie=e.dl.reduce((m,x)=>x.t&&plusH(x.t,INST_H)>m?plusH(x.t,INST_H):m,'');const pt=ie>SLK.meas.d?ie:SLK.meas.d;if(pt<='19:00'&&rp<(pt<='16:00'?2:1))return{d,hf:'pm',t:pt}}}return null}
 function addWork(d,n){let x=new Date(d);x.setHours(12,0,0,0);const st=n<0?-1:1;let k=Math.abs(n);while(k>0){x=addDays(x,st);if(x.getDay()!==0)k--}return x}
 function freeSlot(d0,excl){return nextSlot('meas',d0,excl)}
 const WDN=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 function schedCheck(kind,d,h,excl){if(!d||!h)return null;const k=dayK(d),w=parse(d).getDay(),e=slotEv(d,excl),K=kind==='rdv'?'meas':kind==='trip'?'shop':'inst',S=SLK[K],nt=nTask(e),
     nx=f=>f?'أقرب وقت مناسب : '+S.i+' '+longDate(f.d)+' على '+f.t:'ما كاين حتى وقت مناسب',aft=()=>nx(nextSlot(K,iso(addDays(parse(d),1)),excl));
-  const rule='(📏 القياس → 🛒 التبضع النهار لي من بعد → 🔧 التركيب من بعد 5 ولا 6 أيام · 🕌 الجمعة الصباح خاوي · 🚫 الأحد غير القياسات · تركيب واحد ف النهار · 2 خدمات ف النهار ماكسيموم)';
-  if(K!=='meas'&&k.am!=='work')return[S.i+' '+S.l+' ما كيكونش هاد النهار : '+(w===5?'الجمعة الصباح ديال الجامع':'الأحد المحلات مسدودين'),aft(),rule];
-  if(K==='meas'&&w===5&&h<'16:00')return['🕌 الجمعة الصباح ديال الجامع : القياس من 16:00 لفوق','الساعة لي اخترتي : '+h,rule];
+  const rule='(📏 القياس → 🛒 التبضع النهار لي من بعد → 🔧 التركيب من بعد 5 ولا 6 أيام · 🕌 الجمعة : من 16:00 · 🚫 الأحد غير القياسات · تركيب واحد ف النهار · 2 خدمات ف النهار ماكسيموم)';
+  if(w===5&&h<'16:00')return['الجمعة : الصباح ديال الجامع، الخدمة كتبدا من 16:00','بدل الساعة ل 16:00 ولا من بعد (الساعة لي اخترتي : '+h+')',rule];
+  if(K!=='meas'&&w===0)return[S.i+' '+S.l+' ما كيكونش هاد النهار : الأحد المحلات مسدودين',aft(),rule];
   if(h<S.f||h>S.t)return[S.i+' '+S.l+' خاصو يكون بين '+S.f+' و '+S.t,'الساعة لي اخترتي : '+h,rule];
   if(K==='meas'&&e.rv.filter(x=>halfOf(x.t)===halfOf(h)).length>=2)return['📏 هاد '+(halfOf(h)==='am'?'الصباح':'العشية')+' فيه ديجا 2 ديال القياسات',aft(),rule];
   if(K==='inst'&&e.dl.length)return['🔧 هاد النهار فيه ديجا تركيب : '+e.dl[0].l,aft(),'(تركيب واحد ف النهار)'];
-  if(K==='meas'&&e.dl.some(x=>x.t&&x.t<=h))return['📏 القياس خاصو يكون قبل التركيب ديال هاد النهار (التركيب على '+e.dl.find(x=>x.t&&x.t<=h).t+')','بدل الساعة ديال القياس قبل التركيب، ولا اختار نهار آخر',rule];
+  {const di=e.dl.find(x=>x.t&&x.t<=h&&h<plusH(x.t,INST_H));if(K==='meas'&&di)return['📏 التركيب كياخد '+INST_H+' سوايع (من '+di.t+' حتى '+plusH(di.t,INST_H)+')','القياس من '+plusH(di.t,INST_H)+' لفوق، ولا اختار نهار آخر',rule]}
   if(K==='inst'&&e.rv.some(x=>x.t&&x.t>=h))return['🔧 التركيب خاصو يكون من بعد القياس ديال هاد النهار (القياس على '+e.rv.find(x=>x.t&&x.t>=h).t+')',aft(),rule];
   const has=K==='meas'?e.rv.length:K==='shop'?e.tk.length:e.dl.length;if(!has&&nt>=2)return['هاد النهار فيه ديجا 2 ديال الخدمات',aft(),rule];
   return null}
@@ -2224,28 +2250,29 @@ renderPlanner();
   const HT={'الصباح':'10:00','العشية':'16:00'},STS=x=>/تأكد|مؤكد/.test(x)?'confirmed':/ملغي/.test(x)?'out':'pending';/* ما جاوبش = في الانتظار */
   function items(){const td=iso(new Date()),L=[];
     clients.forEach(c=>{if(c.src!=='jadwal'&&c.date&&c.time&&c.status!=='out'&&c.date>=td)L.push({d:c.date,h:halfOf(c.time),l:'قياس · '+c.name})});
-    orders.forEach(o=>{const d=wkVal(o,'date'),k=wkVal(o,'tkd');if(d&&d>=td)L.push({d,h:halfOf(wkVal(o,'time')||'11:00'),l:'تركيب · '+o.name});if(k&&k>=td)L.push({d:k,h:halfOf(wkVal(o,'tkt')||'10:00'),l:'تبضع · '+o.name})});
+    orders.forEach(o=>{const d=wkVal(o,'date'),k=wkVal(o,'tkd');if(d&&d>=td){const ti=wkVal(o,'time')||'11:00',te=plusH(ti,INST_H);L.push({d,h:halfOf(ti),l:'تركيب · '+o.name});if(halfOf(ti)==='am'&&te>'16:00')L.push({d,h:'pm',l:(te>'19:00'?'تركيب · ':'قياس · ')+'من بعد التركيب · '+o.name})}if(k&&k>=td)L.push({d:k,h:halfOf(wkVal(o,'tkt')||'10:00'),l:'تبضع · '+o.name})});
     return L.sort((a,b)=>(a.d+a.h+a.l).localeCompare(b.d+b.h+b.l))}
   let busy=0;
   async function go(manual){if(!J.url||!J.tok){if(manual)toast('زيد الرابط والرمز السري');return}if(busy&&Date.now()-busy<40000)return;busy=Date.now();if(manual)st('جاري المزامنة…');
     const tf=(u,o)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),25000);return fetch(u,Object.assign({signal:c.signal,cache:'no-store'},o||{})).finally(()=>clearTimeout(t))};
     try{const r=await tf(J.url+(J.url.includes('?')?'&':'?')+'token='+encodeURIComponent(J.tok)+'&_='+Date.now()),j=await r.json();
       if(!j.ok)throw new Error(j.error==='token'?'الرمز السري غالط':(j.error||''));if(!Array.isArray(j.rows))throw new Error('الرابط ماشي ديال الجدول');
-      const fresh=[],upd=[];let ch=false;
+      const fresh=[],upd=[],became=[];let ch=false;
       j.rows.forEach(w=>{let ph=String(w.phone||'').replace(/\s/g,'');if(/^\d{9}$/.test(ph))ph='0'+ph;const key='jd|'+(ph.replace(/\D/g,'')||w.name.toLowerCase()),
-          sig=JSON.stringify([w.name,ph,w.city,w.nbw,w.status,w.date,w.half,w.note,w.loc||'']),date=w.date||'',time=date?(w.time||HT[w.half]||'10:00'):'';
+          sig=JSON.stringify([w.name,ph,w.city,w.nbw,w.status,w.date,w.half,w.note,w.loc||'',w.tries||0]),date=w.date||'',time=date?(w.time||HT[w.half]||'10:00'):'';
         const old=clients.find(c=>c.jkey===key);
         if(old){if(old.jsig===sig){const sd=date,stm=time,lo=old.status==='out',so=STS(w.status)==='out';if(lo!==so||(!lo&&((old.date||'')!==sd||((old.date||'')&&(old.time||'')!==stm))))upd.push({phone:ph,d:old.date||'',t:old.date?(old.time||'10:00'):'',out:lo,name:old.name});return}
-          if(old.jsig!==sig){Object.assign(old,{jsig:sig,name:w.name,phone:ph,city:w.city,nbw:+w.nbw||old.nbw||0,status:STS(w.status),date:(STS(w.status)==='out'&&!date&&old.date)?old.date:date,time:(STS(w.status)==='out'&&!date&&old.date)?old.time:time,details:w.note||old.details||'',loc:w.loc||old.loc||''});ch=true}return}
+          if(old.jsig!==sig){Object.assign(old,{jsig:sig,name:w.name,phone:ph,city:w.city,nbw:+w.nbw||old.nbw||0,status:STS(w.status),date:(STS(w.status)==='out'&&!date&&old.date)?old.date:date,time:(STS(w.status)==='out'&&!date&&old.date)?old.time:time,details:w.note||old.details||'',loc:w.loc||old.loc||'',tries:+w.tries||0});if(!old.jok&&(STS(w.status)==='confirmed'||date)){old.jok=1;old.jat=Date.now();old.nw=1;became.push(old)}ch=true}return}
         if(arc().some(a=>a.jkey===key)||orders.some(o=>o.id==='j'+hs(key)))return;
-        const c={id:'j'+hs(key),jkey:key,jsig:sig,key,name:w.name,phone:ph,city:w.city,addr:'',nbw:+w.nbw||0,ws:[],measure:'unknown',fabric:'',seka:'',price:'',q:'',gmail:'',at:w.at||'',details:w.note||'',loc:w.loc||'',src:'jadwal',status:STS(w.status),date,time,nw:1};
+        const c={id:'j'+hs(key),jkey:key,jsig:sig,key,name:w.name,phone:ph,city:w.city,addr:'',nbw:+w.nbw||0,ws:[],measure:'unknown',fabric:'',seka:'',price:'',q:'',gmail:'',at:w.at||'',details:w.note||'',loc:w.loc||'',tries:+w.tries||0,src:'jadwal',status:STS(w.status),date,time,nw:1};
+        if(STS(c.status)==='confirmed'||c.status==='confirmed'||date){c.jok=1;c.jat=Date.now();became.push(c)}
         clients.unshift(c);fresh.push(c);ch=true});
       if(ch){save();render()}
       /* بدلتي الموعد ولا لغيتي/رجعتي زبون ديال الدرية : كيتصيفط للجدول و للدرية */
       for(const u of upd){try{const q=await tf(J.url,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({token:J.tok,action:'oset'},u))}),qj=await q.json();if(!qj.ok)toast((qj.msg||'ما تبدلش ف الجدول')+' · '+u.name)}catch(x){}}
       if(upd.length){J.sig='';busy=0;setTimeout(()=>go(false),1500)}
-      {let SEEN={};try{SEEN=JSON.parse(localStorage.getItem('ghamia_jseen')||'{}')}catch(x){}const nw=fresh.filter(c=>!SEEN[c.jkey]);fresh.forEach(c=>SEEN[c.jkey]=1);if(fresh.length)try{localStorage.setItem('ghamia_jseen',JSON.stringify(SEEN))}catch(x){}
-        if(nw.length){const t=nw.length>1?nw.length+' زبناء من الدرية':'زبون جديد من الدرية';if(soundOn)beep([[880,.08],[1175,.2]],'sine',.25);banner(t,nw.slice(0,2).map(c=>c.name+(c.date?' · '+c.date.split('-').reverse().slice(0,2).join('/'):'')).join(', '))}}
+      {let SEEN={};try{SEEN=JSON.parse(localStorage.getItem('ghamia_jseen')||'{}')}catch(x){}const nw=became.filter(c=>!SEEN[c.jkey]);became.forEach(c=>SEEN[c.jkey]=1);if(became.length)try{localStorage.setItem('ghamia_jseen',JSON.stringify(SEEN))}catch(x){}
+        if(nw.length){const t=nw.length>1?nw.length+' زبناء مأكدين من الدرية':'زبون مأكد من الدرية';if(soundOn)beep([[880,.08],[1175,.2]],'sine',.25);banner(t,nw.slice(0,2).map(c=>c.name+(c.date?' · '+c.date.split('-').reverse().slice(0,2).join('/'):'')).join(', '))}}
       const k9=x=>String(x||'').replace(/\D/g,'').slice(-9);let comm=[];try{comm=clients.filter(c=>c.src==='jadwal').map(c=>{const o=orders.find(o=>o.id===c.id);return{k:k9(c.phone)+'|'+String(c.name||'').trim(),v:(k=>k==='yes'?'+'+drCom(c)+' درهم · ربحتيهم':k==='wait'?'+'+drCom(c)+' درهم · ملي يخلص التسبيق':DRL[k])(drSt(c,(o&&o.q)||c.quote)),nb:devNb(c)}});}catch(x){}
       let it=[];try{it=items()}catch(x){};const sg=JSON.stringify([it,comm]);
       if(manual||sg!==J.sig){const p=await tf(J.url,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({token:J.tok,action:'busy',items:it,comm})}),pj=await p.json();if(!pj.ok)throw new Error(pj.error||'');J.sig=sg}
@@ -2412,6 +2439,8 @@ renderPlanner();
 /* ===== الذاكرة ف Google Drive (cloud) ===== */
 (function(){const CK='ghamia_cloud_v1',TK='ghamia_cloud_s',C_URL='https://script.google.com/macros/s/AKfycbwMGEUPzuxMJp8mrm2TXOnf1B2s5lHWXkuhmFzl2raOx9OLiQMzOeoNBh-iNiVDy7vBkA/exec',C_TOK='g2h37udmx93moehs0';
   let C={url:C_URL,tok:C_TOK,seq:0,joined:false,last:''};try{C=Object.assign(C,JSON.parse(localStorage.getItem(CK)||'{}'))}catch(e){}if(!C.url||/AKfycbxFLnn/.test(C.url)){C.url=C_URL;C.joined=false;C.seq=0}if(!C.tok)C.tok=C_TOK;
+  /* v3 : مرة وحدة، كل جهاز كيرجع ياخد النسخة لي ف الذاكرة (باش لي تمسح ف التيليفون يتمسح حتى ف PC) */
+  if(C.v3!==1){C.url=C_URL;C.tok=C_TOK;C.joined=false;C.seq=0;C.v3=1;try{localStorage.removeItem(TK)}catch(e){}}
   let TS={};try{TS=JSON.parse(localStorage.getItem(TK)||'{}')||{}}catch(e){}if(C.joined&&!Object.keys(TS).length&&C.seq)GHS.keys().forEach(k=>{if(/^ghamia/.test(k))TS[k]=C.seq});
   const raw=Storage.prototype.setItem,rawRm=Storage.prototype.removeItem;let applying=false,pT=null,busy=false,dirty={},waitReload=false;
   const sv=()=>{try{raw.call(localStorage,CK,JSON.stringify(C));raw.call(localStorage,TK,JSON.stringify(TS))}catch(e){}};
@@ -2443,7 +2472,7 @@ renderPlanner();
       if(!C.joined){
         let take=true;
         if(!sk.length)take=false;
-        else if(loc.length)take=confirm('☁️ أول مزامنة ف هاد الجهاز.\n\nOK : نجيب المعلومات لي ف الذاكرة (ديال الجهاز الآخر)\nAnnuler : نخلي المعلومات لي هنا و نصيفطوهم للذاكرة');
+        else if(loc.length)take=confirm('☁️ المزامنة بين التيليفون و PC.\n\nOK : ناخد المعلومات لي ف الذاكرة (هادي هي لي خاصك ف الغالب)\nAnnuler : نخلي غير المعلومات لي ف هاد الجهاز و نمسح بيها الذاكرة');
         if(take){applying=true;loc.forEach(k=>{if(!it[k])rawRm.call(localStorage,k)});sk.forEach(k=>{const x=it[k];if(x.d)rawRm.call(localStorage,k);else raw.call(localStorage,k,x.v);TS[k]=x.s});applying=false;changed=true}
         else{sk.forEach(k=>{TS[k]=it[k].s});loc.forEach(k=>{dirty[k]=1})}
         C.joined=true;C.seq=j.seq||0;sv();busy=false;stamp();if(changed){reloadSoon()}else push();return}

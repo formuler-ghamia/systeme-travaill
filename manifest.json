@@ -1,1 +1,7 @@
-{"name":"GHAMIA & CO","short_name":"GHAMIA","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#000000","theme_color":"#000000","dir":"rtl","lang":"ar","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{"name": "GHAMIA & CO", "short_name": "GHAMIA", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#2B211A", "theme_color": "#000000", "dir": "rtl", "lang": "ar", "orientation": "portrait",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]}
